@@ -1,11 +1,11 @@
-# 🚀 Guía para ejecutar el proyecto — Sistema ERP Ligero (Node.js + Express + SQLite)
+# Guía para ejecutar el proyecto — Sistema ERP Ligero (Node.js + Express + SQLite)
 
-## ✅ Requisitos mínimos
+## Requisitos mínimos
 
 Antes de ejecutar el proyecto, asegúrese de tener instalado:
 
 - **Node.js v18 o superior**  
-  👉 https://nodejs.org/
+   https://nodejs.org/
 
 - **npm** (se instala junto con Node.js)
 
